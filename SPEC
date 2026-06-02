@@ -1,0 +1,17 @@
+# Specification: Authentication & Dashboard Flow
+
+## 1. Requerimientos Funcionales
+- **Registro:** El formulario debe capturar Nombre, Email y Contraseña. 
+- **Login:** Validación de credenciales. Si es exitoso, almacenar el token JWT.
+- **Dashboard:** Ruta protegida. Si no hay un JWT válido, redirigir al Login.
+
+## 2. Criterios de Aceptación (Para QA)
+- Los formularios deben tener validación en tiempo real.
+- Las contraseñas deben estar enmascaradas.
+- Los correos de prueba generados por QA deben usar el dominio `@gmail.com` por consistencia de base de datos.
+- Las interfaces deben seguir un enfoque Mobile-first utilizando Tailwind v4.
+
+## 3. Dependencias de API (Backend Asumido)
+- `POST /api/register`
+- `POST /api/login`
+- `GET /api/user` (Protegido por Bearer Token)
